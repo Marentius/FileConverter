@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.1](https://github.com/Marentius/FileConverter/compare/fileconverter-v1.12.0...fileconverter-v1.12.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* resolve npm audit vulnerabilities ([#193](https://github.com/Marentius/FileConverter/issues/193)) ([38f9349](https://github.com/Marentius/FileConverter/commit/38f93498c0701086391a5cea11664e60a728b0cf))
+
 ## [1.12.0](https://github.com/Marentius/FileConverter/compare/fileconverter-v1.11.1...fileconverter-v1.12.0) (2026-10-19)
 
 
