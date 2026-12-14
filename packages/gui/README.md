@@ -57,7 +57,7 @@ This builds core and the renderer, then creates a platform-specific app under `p
 | Ubuntu/Debian x64 | `FileConverter-X.Y.Z-linux-x64.deb` | Open in the system package installer. The app appears in the applications menu. |
 | Other Linux x64 | `FileConverter-X.Y.Z-linux-x64.AppImage` | Allow execution in file properties, then open the single AppImage. No ZIP extraction. |
 
-Official desktop installers are provided for Windows x64 and Linux x64. Build separately on Windows and Linux. Electron Forge prepares the existing locked application bundle, and electron-builder 26.15.3 creates NSIS, DEB and AppImage distributions from that exact bundle (`--prepackaged`). This replaces the ZIP maker without rebuilding the native conversion dependencies for Electron. electron-builder is a pinned build-only dependency; it provides one maintained installer tool across platforms.
+Official desktop installers are provided for Windows x64 and Linux x64. Build separately on Windows and Linux. Electron Forge prepares the locked application bundle, and electron-builder creates NSIS, DEB and AppImage distributions from that bundle with `--prepackaged`. The pinned electron-builder prerelease includes updated packaging dependencies.
 
 The desktop version belongs to `packages/gui/package.json` and releases use `gui-vX.Y.Z` tags. CI installs Windows/DEB packages, extracts the AppImage, and tests the installed bundled Node worker and an image conversion. Windows shortcuts and Linux desktop integration are also checked. Publication promotes these tested files with commit/version/hash verification.
 
