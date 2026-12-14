@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.11.4](https://github.com/Marentius/FileConverter/compare/gui-v1.11.3...gui-v1.11.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* resolve npm audit vulnerabilities ([#193](https://github.com/Marentius/FileConverter/issues/193)) ([38f9349](https://github.com/Marentius/FileConverter/commit/38f93498c0701086391a5cea11664e60a728b0cf))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @fileconverter/core bumped from 1.12.0 to 1.12.1
+
 ## [1.11.3](https://github.com/Marentius/FileConverter/compare/gui-v1.11.2...gui-v1.11.3) (2026-10-19)
 
 
