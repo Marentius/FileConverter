@@ -29,7 +29,6 @@ module.exports = {
       { target: "deb", arch: ["x64"] },
     ],
     executableName: "FileConverter",
-    syncDesktopName: true,
     category: "Utility",
     icon: path.join(__dirname, "icons/icon.png"),
     artifactName: "FileConverter-${version}-linux-x64.${ext}",

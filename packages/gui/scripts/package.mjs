@@ -39,9 +39,10 @@ if (result.error) throw result.error;
 if (result.status !== 0) process.exit(result.status || 1);
 
 if (action === "make") {
-  const builderCli = createRequire(import.meta.url).resolve(
-    "electron-builder/out/cli/cli.js",
+  const builderEntry = createRequire(import.meta.url).resolve(
+    "electron-builder",
   );
+  const builderCli = path.resolve(path.dirname(builderEntry), "..", "cli.js");
   const app = path.join(
     guiRoot,
     "out",
